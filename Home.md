@@ -21,11 +21,11 @@ The following AMSAT Satellites were using IPS on their integrated housekeeping c
 * AMSAT-OSCAR 40 (P3-D): successfully launched on November 16th 2000 
 * AMSAT OSCAR-21 (Radio Sputnik-14): RUDAK-II successfully launched on 29th January 1991 
 
-This Repository is dedicated to Prof. Dr. Karl Meinzer DJ4ZC in recognition of over 40 years outstanding contributions to the AMSAT Amateur Space Programme. He was also the founder of AMSAT Deutschland (AMSAT-DL).
+This Repository is dedicated to Prof. Dr. Karl Meinzer DJ4ZC in recognition of over 40 years outstanding contributions to the AMSAT Amateur Space Programme. He was also the founder of [AMSAT Deutschland (AMSAT-DL)](https://amsat-dl.org)
 
 ## Book
 
-A printed version of the IPS book is available on  https://www.amazon.co.uk/gp/product/B07SGWCSKT
+A printed version of the IPS book is available on  https://www.amazon.com/gp/product/B07SGWCSKT
 
 
 
