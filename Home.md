@@ -1,4 +1,5 @@
-# I P S  --  HIGH LEVEL PROGRAMMING OF SMALL SYSTEMS
+# I P S
+# HIGH LEVEL PROGRAMMING OF SMALL SYSTEMS
 
 IPS has been designed for the AMSAT space projects (communication satellites for radio amateurs) and has since been found to be a very useful tool for programming small systems. It uses an extremely modular and structured approach to develop programs interactively. Because IPS is a high level language, it allows the sharing of programs regardless of the processor for which they were developed.
 
