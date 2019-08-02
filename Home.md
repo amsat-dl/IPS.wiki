@@ -5,8 +5,8 @@ IPS has been designed for the AMSAT space projects (communication satellites for
 
 The following AMSAT Satellites were using IPS on their integrated housekeeping computer (IHU):
 
-AMSAT P3-A: (launch failure) in May 1980
-AMSAT-OSCAR 10 (P3-B): successfully launched on June 16th 1983 
-AMSAT-OSCAR 13 (P3-C): successfully launched on June 15th 1988
-AMSAT-OSCAR 40 (P3-D): successfully launched on November 16th 2000 
-AMSAT OSCAR-21 (Radio Sputnik-14): RUDAK-II successfully launched on 29th January 1991 
+* AMSAT P3-A: (launch failure) in May 1980
+* AMSAT-OSCAR 10 (P3-B): successfully launched on June 16th 1983 
+* AMSAT-OSCAR 13 (P3-C): successfully launched on June 15th 1988
+* AMSAT-OSCAR 40 (P3-D): successfully launched on November 16th 2000 
+* AMSAT OSCAR-21 (Radio Sputnik-14): RUDAK-II successfully launched on 29th January 1991 
