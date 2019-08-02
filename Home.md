@@ -23,5 +23,10 @@ The following AMSAT Satellites were using IPS on their integrated housekeeping c
 
 This Repository is dedicated to Prof. Dr. Karl Meinzer DJ4ZC in recognition of over 40 years outstanding contributions to the AMSAT Amateur Space Programme. He was also the founder of AMSAT Deutschland (AMSAT-DL).
 
+## Book
+
+A printed version of the IPS book is available on  https://www.amazon.co.uk/gp/product/B07SGWCSKT
+
+
 
 
